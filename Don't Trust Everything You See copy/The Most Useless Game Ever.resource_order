@@ -1,0 +1,12 @@
+{
+  "FolderOrderSettings":[],
+  "ResourceOrderSettings":[
+    {"name":"FSpikeO","order":7,"path":"objects/FSpikeO/FSpikeO.yy",},
+    {"name":"GroundO","order":3,"path":"objects/GroundO/GroundO.yy",},
+    {"name":"PlayerO","order":2,"path":"objects/PlayerO/PlayerO.yy",},
+    {"name":"RSpikeO","order":6,"path":"objects/RSpikeO/RSpikeO.yy",},
+    {"name":"GroundS","order":4,"path":"sprites/GroundS/GroundS.yy",},
+    {"name":"PlayerS","order":1,"path":"sprites/PlayerS/PlayerS.yy",},
+    {"name":"SpikeS","order":5,"path":"sprites/SpikeS/SpikeS.yy",},
+  ],
+}
